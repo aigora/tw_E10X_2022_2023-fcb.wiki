@@ -34,8 +34,10 @@ Si se leen los datos de 2022:
    Después te salen los datos
 ![](https://github.com/aigora/tw_E10X_2022_2023-fcb/blob/master/IMAGES/Datos%20estad%C3%ADsticos%20de%20una%20energ%C3%ADa.png)
 
- * Mercados : Aquí se pueden consultar diferentes datos como el precio de la luz. También se tiene la opción de "comercio" en la que si el usuario decide entrar, verá que puede acceder a los datos de exportaciones e importaciones leyendo el fichero todas-fronteras-fisicos_01-2021_12-2022.csv
-también puede acceder a distintos datos estadísticos.
+ * Mercados : Cuando seleccionas esta opción se abre un submenu en el que seleccionas lo que quieres hacer en esta opción.
+![](https://github.com/aigora/tw_E10X_2022_2023-fcb/blob/master/IMAGES/Mercados.png)
+   En este submenu si accedes a precio de la luz puedes consultar los precios industriales y comerciales.
+
  * Salir de base de datos: Tienes la opción de salirte de la base de datos.
 - Opción 3: Se ejecuta la opción de abrir un fichero denominado registro.txt y escribir en él. Este registro de la persona se queda guardado en dicho 
   fichero. Es decir esta información no se pierde.
