@@ -1,7 +1,9 @@
 2. **FUNCIONES**
 En este apartado se va a explicar la utilidad y funcionamiento de cada una de las funciones implementadas en el código junto con sus prototipos reales. 
- * void mostrar_introduccion(void). Esta función
- * void programaEnUnaFuncion(Energias registros[FILAS]);
+ * void mostrar_introduccion(void). Esta función es meramente estética, el programa de la función abre el fichero "descripcion.red.electrica.txt" y muestra el título del trabajo y la introducción de una manera muy elegante.
+ * void programaEnUnaFuncion(Energias registros[FILAS]); Esta función lee el fichero "generacion_por_tecnologias_21_22_puntos_simplificado.csv" que es el fichero principal del trabajo. Con un bucle for, se "salta" las 5 primeras filas del fichero, que no nos necesitamos mostrar por pantalla.
+Después con un bucle while se separan con comas los elementos y se copia el nombre de las energías. 
+Por último la función almacena los datos en un vector de estructuras con un bucle while.
  * void lectura_fichero_expor(exportacion paises[FILAS2]). Esta función es la encargada de abrir el fichero "todas-fronteras-fisicos_01-2021_12-2022.csv" y almacenarlo en un vector de estructuras. Funciona con un bucle for que coge las 5 primeras filas del archivo (para no enseñarlas por pantalla)****. Después con otro bucle while, se separan los elementos por comas y se guarda el título de la generación. Por último se almacenan los datos en un vector de estructuras con un bucle while
  * void base_de_datos(Energias registros[FILAS],exportacion paises[FILAS2]). Con esta función se muestra la base de datos, sus diferentes entradas y en cada entrada, hay distintas sub-entradas. El grueso de la función depende de un switch-case en el que se prevén 4 opciones: con la primera opción podemos ver los datos de generación, escogiendo el año del que queremos la información, también con un switch-case anidado.
 En la segunda opción se presentan todos los datos estadísticos para cada energía. Con la tercera opción del switch-case se puede acceder a datos de la opción "mercados" y por último como cuarta opción el usuario tiene la opción de salir de la base de datos.
@@ -20,8 +22,14 @@ Lo hace mediante un bucle for en este caso, que recorre la fila de la energía s
  * double sumaenergia2021(Energias tipo). Esta función suma todos los valores mensuales de un tipo de generación del año 2021. Nuevamente la suma se consigue con un bucle for que recorre la fila del tipo de generación seleccionada hasta la columna 12 incluida y los suma, la función devuelve este resultado.
  * double sumaenergia2022(Energias tipo). Esta función suma todos los valores mensuales de un tipo de generación del año 2022. Nuevamente la suma se consigue con un bucle for que recorre la fila del tipo de generación seleccionada desde la columna 13 a la 24 incluida y los suma, la función devuelve este resultado.
  * double diferencia_2021_2022(Energias tipo). Esta función muestra la diferencia de generación entre el 2021 y el 2022, la función calcula el total de energía producida en cada año mediante dos bucles for, de forma similar a lo explicado en funciones previas, y por último devuelve el resultado de la resta del total del año 2022 - el total del año 2021, de forma que si este resultado es negativo, se entiende que se a generado menos en el segundo año que en el primero y la aportación de ese tipo de generación en concreto a disminuido.
- * void registro(). Esta función muestra la interfaz del apartado "registro". se define una estructura en la que se guardarán los datos de los usuarios que se registren. Se da la opción de registrarse 
+ * void registro(). Esta función muestra la interfaz del apartado "registro". se define una estructura en la que se guardarán los datos de los usuarios que se registren. Se da la opción de registrarse, ver los usuarios que se han registrado, eliminar el registro de usuarios y salir.
+Se elige opción mediante un swtich-case.
+En la primera opción mediiante una serie de printf y scanf, el programa pedirá al usuario el nombre apellidos y edad.
+Si se decide ver el registro total, se abre un fichero en el que se guardan los datos de la gente que se a registrado y se muestra por pantalla las estructuras que contienen nombre apellidos y edad de cada usuario registrado.
+Como última opción del apartado registro, se puede limpiar el fichero y borrar a los anteriores usuarios, abriendo de nuevo el fichero y utilizando la función system("cls").
  * void mesmaximo2021(Energias tipo). Esta función calcula el mes en el que más energía se generó en el año 2021. La forma que tiene la función de calcular esto es: primero con un bucle while se calcula el valor máximo (algo parecido a la función que calculaba la máxima energía), a continuación iguala una variable auxiliar al valor de la columna en el que se haya el valor máximo. Por último con un switch-case se asigna una respuesta a cada número, es decir si resulta que el valor máximo está en la posición 7, el mes que se le asignará a dicha posición será julio, y así con los demás meses.
  * void mesmaximo2022(Energias tipo). Esta función funciona igual que la anterior, con la salvedad de que el bucle while recorre la fila a partir de las 12 últimas columnas.
- * void exportaciones(exportacion paises[FILAS2]).
+ * void exportaciones(exportacion paises[FILAS2]). Esta función muestra por pantalla los datos leídos del fichero "todas-fronteras-fisicos_01-2021_12-2022.csv" y algunos datos estadísticos.
+si se opta por ver los datos del fichero, estos son mostrados por pantalla gracias a la acción de un bucle for anidado dentro de otro bucle for recorriendo filas y columnas e imprimiendo importaciones exportaciones y saldo total.
+
 
