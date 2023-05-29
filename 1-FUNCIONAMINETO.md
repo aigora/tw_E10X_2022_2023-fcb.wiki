@@ -1,1 +1,15 @@
-PRUBEA
+1. **FUNCIONAMIENTO:**
+En primer lugar, te aparece información sobre la empresa de la cual hemos obtenido los datos, para ello hemos utilizado un fichero denominado descripcion.red.electrica.txt.
+Además hemos configurado un menú en el que se te abren diversas opciones:
+- Opción 1: Breve explicación sobre como utilizar de forma correcta la aplicación.
+- Opcion 2: Se ejecuta la función de leer el fichero denominado generacion_por_tecnologias_21_22_puntos_simplificado.csv y almacena los datos en un vector de estructuras. Además se abre un submenú en el que se te abren diversas opciones de consulta de información:
+ * Mostrar datos: En este apartado te da a su vez la opción de ver información del año 2021 o del año 2022. Dependiendo del año elegido te aparece la 
+   información de los megavatios obtenidos en cada mes de cada tipo.
+ * Datos estadísticos: En esta parte te permite elegir el tipo de generación de energía de la que quieras ver datos estadísticos. Estos datos son valor 
+   mínimo y máximo, media y generación total de cada año y también te permite ver la diferencia de energía generada entre 2021 y 2022. Esta información 
+   viene implementada en funciones.
+ * Mercados : Aquí se pueden consultar diferentes datos como el precio de la luz. También se tiene la opción de "comercio" en la que si el usuario decide entrar, verá que puede acceder a los datos de exportaciones e importaciones leyendo el fichero todas-fronteras-fisicos_01-2021_12-2022.csv
+también puede acceder a distintos datos estadísticos.
+ * Salir de base de datos: Tienes la opción de salirte de la base de datos.
+- Opción 3: Se ejecuta la opción de abrir un fichero denominado registro.txt y escribir en él. Este registro de la persona se queda guardado en dicho 
+  fichero. Es decir esta información no se pierde.
