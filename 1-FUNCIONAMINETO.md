@@ -53,5 +53,4 @@ si seleccionas la opción de datos estadísticos aparecerá un submenú para ele
 
 
  * Salir de base de datos: Tienes la opción de salirte de la base de datos.
-- Opción 3: Se ejecuta la opción de abrir un fichero denominado registro.txt y escribir en él. Este registro de la persona se queda guardado en dicho 
-  fichero. Es decir esta información no se pierde.
+- Opción 3: Se ejecuta un submenú en el que puedes seleccionar varias opciones.
