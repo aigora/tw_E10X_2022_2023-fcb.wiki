@@ -46,8 +46,9 @@ Si seleccionas la opción mostrar datos se mostrán las interacciones con otros 
 ![](https://github.com/aigora/tw_E10X_2022_2023-fcb/blob/master/IMAGES/mostrardatoscomercio.png)
 
 si seleccionas la opción de datos estadísticos aparecerá un submenú para elegir que dato ver
-![](https://github.com/aigora/tw_E10X_2022_2023-fcb/blob/master/IMAGES/mediascomercio.png)
-
+![](https://github.com/aigora/tw_E10X_2022_2023-fcb/blob/master/IMAGES/Interfaz%20registro.png)
+ si seleccionas la opción de registrarte, te preguntará por tu nombre, apellidos y edad y lo almacenará en el fichero registros.txt
+![](https://github.com/aigora/tw_E10X_2022_2023-fcb/blob/master/IMAGES/Interfaz%20registro.png)
 
 
 
