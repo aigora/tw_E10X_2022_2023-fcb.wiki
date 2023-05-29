@@ -2,22 +2,26 @@
 En este apartado se va a explicar la utilidad y funcionamiento de cada una de las funciones implementadas en el código junto con sus prototipos reales. 
  * void mostrar_introduccion(void). Esta función
  * void programaEnUnaFuncion(Energias registros[FILAS]);
- * void lectura_fichero_expor(exportacion paises[FILAS2]). Esta función es la encargada de abrir el fichero "todas-fronteras-fisicos_01-2021_12-2022.csv". funciona con un bucle for que coge las 5 primeras filas del archivo (para no enseñarlas por pantalla)****. Después con otro bucle while, se separan los elementos por comas y se guarda el título de la generación. Por último se almacenan los datos en un vector de estructuras con un bucle while
+ * void lectura_fichero_expor(exportacion paises[FILAS2]). Esta función es la encargada de abrir el fichero "todas-fronteras-fisicos_01-2021_12-2022.csv" y almacenarlo en un vector de estructuras. Funciona con un bucle for que coge las 5 primeras filas del archivo (para no enseñarlas por pantalla)****. Después con otro bucle while, se separan los elementos por comas y se guarda el título de la generación. Por último se almacenan los datos en un vector de estructuras con un bucle while
  * void base_de_datos(Energias registros[FILAS],exportacion paises[FILAS2]). Con esta función se muestra la base de datos, sus diferentes entradas y en cada entrada, hay distintas sub-entradas. El grueso de la función depende de un switch-case en el que se prevén 4 opciones: con la primera opción podemos ver los datos de generación, escogiendo el año del que queremos la información, también con un switch-case anidado.
-En la segunda opción se presentan todos los datos estadísticos para cada energía. Con la tercera opcion del switch-case se puede acceder a datos de la opción "mercados" y por último como cuarta opción el usuario tiene la opción de salir de la base de datos.
+En la segunda opción se presentan todos los datos estadísticos para cada energía. Con la tercera opción del switch-case se puede acceder a datos de la opción "mercados" y por último como cuarta opción el usuario tiene la opción de salir de la base de datos.
  * void datos_estadisticos(Energias registros[FILAS]). Esta función es la que muestra los datos estadísticos al usuario, primero pregunta sobre que energía quiere información y nuevamente, mediante un switch-case, dependiendo de lo que escriba el usuario se le darán los datos estadísticos de la generación que desee.
- * void mercados(Energias registros[FILAS],exportacion paises[FILAS2]);
- * double minimo2021(Energias tipo);
- * double minimo2022(Energias tipo);
- * double emax2021(Energias tipo);
- * double emax2022(Energias tipo);
- * double mediaprimerano(Energias tipo);
- * double mediasegundoano(Energias tipo);
- * double sumaenergia2021(Energias tipo);
- * double sumaenergia2022(Energias tipo);
- * double diferencia_2021_2022(Energias tipo);
- * void registro();
- * void mesmaximo2021(Energias tipo);
- * void mesmaximo2022(Energias tipo);
- * void exportaciones(exportacion paises[FILAS2]);
+ * void mercados(Energias registros[FILAS],exportacion paises[FILAS2]). En esta función está diseñada toda la interfaz del apartado "mercados", se puede acceder a diferentes opciones mediante un switch-case, si el usuario decide acceder a "Consultar el precio de la luz", tendrá otra vez dos opciones programadas otra vez con un switch-case anidado para elegir entre el precio a nivel industrial y el precio a nivel comercial. Si escoge la opción "comercio" (estamos hablando del primer switch case), el usuario podrá ver los datos de exportaciones e importaciones leídos del fichero "todas-fronteras-fisicos_01-2021_12-2022.csv" mediante la función "lectura_fichero_expor" también puede elegir la opción de ver datos estadísticos---------
+ * double minimo2021(Energias tipo). Esta función calcula el mínimo de energía generado en el año 2021, se puede aplicar a cada tipo de generación.
+Lo hace mediante un bucle while que recorre los valores de una fila desde la columna 0 a la 12 (equivalentes a los meses de 2021) y compara los elementos para ver cual es el menor. la función devuelve el resultado (es decir el valor más pequeño en este caso): 
+ * double minimo2022(Energias tipo). Esta función calcula el mínimo de energía generado en el año 2022, se puede aplicar a cada tipo de generación.
+Lo hace mediante un bucle while que recorre los valores de una fila desde la columna 13 a la 24 (las equivalentes a los meses de 2022) y compara los elementos para ver cual es el menor. la función devuelve el resultado (es decir el valor más pequeño en este caso): 
+ * double emax2021(Energias tipo). Esta función calcula el máximo de energía generado en el año 2021, se puede aplicar a cada tipo de generación.
+Lo hace mediante un bucle for en este caso, que recorre la fila del modo de generación seleccionada (equivalentes a los meses de 2021) y compara los elementos para ver cual es el mayor. la función devuelve el resultado de esta comparación.
+ * double emax2022(Energias tipo). Esta función calcula el máximo de energía generado en el año 2022, se puede aplicar a cada tipo de generación.
+Lo hace mediante un bucle for en este caso, que recorre la fila de la energía seleccionada (equivalentes a los meses de 2022) y compara los elementos para ver cual es el mayor. la función devuelve el resultado de esta comparación.
+ * double mediaprimerano(Energias tipo). Esta función calcula la media de generación del 2021. El código es simple, se trata de un bucle for que suma los valores de una misma fila, después el resultado obtenido de esta suma se divide entre 12, la función devuelve el resultado de esta división que es la media.
+ * double mediasegundoano(Energias tipo). Esta función calcula la media de generación del 2022 El código es simple, se trata de un bucle for que suma los valores de las 12 últimas columnas, después el resultado obtenido de esta suma se divide entre 12, la función devuelve el resultado de esta división que es la media.
+ * double sumaenergia2021(Energias tipo). Esta función suma todos los valores mensuales de un tipo de generación del año 2021. Nuevamente la suma se consigue con un bucle for que recorre la fila del tipo de generación seleccionada hasta la columna 12 incluida y los suma, la función devuelve este resultado.
+ * double sumaenergia2022(Energias tipo). Esta función suma todos los valores mensuales de un tipo de generación del año 2022. Nuevamente la suma se consigue con un bucle for que recorre la fila del tipo de generación seleccionada desde la columna 13 a la 24 incluida y los suma, la función devuelve este resultado.
+ * double diferencia_2021_2022(Energias tipo). Esta función muestra la diferencia de generación entre el 2021 y el 2022, la función calcula el total de energía producida en cada año mediante dos bucles for, de forma similar a lo explicado en funciones previas, y por último devuelve el resultado de la resta del total del año 2022 - el total del año 2021, de forma que si este resultado es negativo, se entiende que se a generado menos en el segundo año que en el primero y la aportación de ese tipo de generación en concreto a disminuido.
+ * void registro(). Esta función muestra la interfaz del apartado "registro". se define una estructura en la que se guardarán los datos de los usuarios que se registren. Se da la opción de registrarse 
+ * void mesmaximo2021(Energias tipo). Esta función calcula el mes en el que más energía se generó en el año 2021. La forma que tiene la función de calcular esto es: primero con un bucle while se calcula el valor máximo (algo parecido a la función que calculaba la máxima energía), a continuación iguala una variable auxiliar al valor de la columna en el que se haya el valor máximo. Por último con un switch-case se asigna una respuesta a cada número, es decir si resulta que el valor máximo está en la posición 7, el mes que se le asignará a dicha posición será julio, y así con los demás meses.
+ * void mesmaximo2022(Energias tipo). Esta función funciona igual que la anterior, con la salvedad de que el bucle while recorre la fila a partir de las 12 últimas columnas.
+ * void exportaciones(exportacion paises[FILAS2]).
 
