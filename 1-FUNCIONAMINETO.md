@@ -40,7 +40,7 @@ Si se leen los datos de 2022:
 ![](https://github.com/aigora/tw_E10X_2022_2023-fcb/blob/master/IMAGES/Precio%20luz%20nivel%20comercial.png)![](https://github.com/aigora/tw_E10X_2022_2023-fcb/blob/master/IMAGES/Precio%20luz%20nivel%20industrial.png)
 
 En la opción comercio se abre un submenú en el que puedes navegar para consultar distintos datos.
-![](https://github.com/aigora/tw_E10X_2022_2023-fcb/blob/master/IMAGES/Precio%20luz%20nivel%20comercial.png)
+![](https://github.com/aigora/tw_E10X_2022_2023-fcb/blob/master/IMAGES/submenucomercio.png)
 
 
  * Salir de base de datos: Tienes la opción de salirte de la base de datos.
