@@ -43,7 +43,9 @@ En la opción comercio se abre un submenú en el que puedes navegar para consult
 ![](https://github.com/aigora/tw_E10X_2022_2023-fcb/blob/master/IMAGES/submenucomercio.png)
 
 Si seleccionas la opción mostrar datos se mostrán las interacciones con otros países cercanos a la península.
-![](https://github.com/aigora/tw_E10X_2022_2023-fcb/blob/master/IMAGES/submenucomercio.png)
+![](https://github.com/aigora/tw_E10X_2022_2023-fcb/blob/master/IMAGES/mostrardatoscomercio.png)
+
+
 
 
  * Salir de base de datos: Tienes la opción de salirte de la base de datos.
