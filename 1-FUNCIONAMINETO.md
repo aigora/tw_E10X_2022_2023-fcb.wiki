@@ -45,6 +45,10 @@ En la opción comercio se abre un submenú en el que puedes navegar para consult
 Si seleccionas la opción mostrar datos se mostrán las interacciones con otros países cercanos a la península.
 ![](https://github.com/aigora/tw_E10X_2022_2023-fcb/blob/master/IMAGES/mostrardatoscomercio.png)
 
+si seleccionas la opción de datos estadísticos aparecerá un submenú para elegir que dato ver
+![](https://github.com/aigora/tw_E10X_2022_2023-fcb/blob/master/IMAGES/mediascomercio.png)
+
+
 
 
 
