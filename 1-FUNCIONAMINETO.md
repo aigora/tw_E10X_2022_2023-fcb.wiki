@@ -4,11 +4,12 @@ En primer lugar, te aparece información sobre la empresa de la cual hemos obten
 Además hemos configurado un menú en el que se te abren diversas opciones:
 
 ![](https://github.com/aigora/tw_E10X_2022_2023-fcb/blob/master/IMAGES/Interfaz.png)
-- Opción 1: Breve explicación sobre como utilizar de forma correcta la aplicación.
+- **Opción 1:**
+ Breve explicación sobre como utilizar de forma correcta la aplicación.
 ![](https://github.com/aigora/tw_E10X_2022_2023-fcb/blob/master/IMAGES/instrucciones.1.png)
      
 
-- Opcion 2: Se ejecuta la función de leer el fichero denominado generacion_por_tecnologias_21_22_puntos_simplificado.csv y almacena los datos en un vector de estructuras. Además se abre un submenú en el que se te abren diversas opciones de consulta de información:
+- **Opción 2:** Se ejecuta la función de leer el fichero denominado generacion_por_tecnologias_21_22_puntos_simplificado.csv y almacena los datos en un vector de estructuras. Además se abre un submenú en el que se te abren diversas opciones de consulta de información:
 ![](https://github.com/aigora/tw_E10X_2022_2023-fcb/blob/master/IMAGES/submenubasedatos.png)
 
 
@@ -48,7 +49,8 @@ Si seleccionas la opción mostrar datos se mostrán las interacciones con otros 
 
 
  * Salir de base de datos: Tienes la opción de salirte de la base de datos.
-- Opción 3: Se ejecuta un submenú en el que puedes seleccionar varias opciones.
+- **Opción 3:** 
+Se ejecuta un submenú en el que puedes seleccionar varias opciones.
 si seleccionas la opción de datos estadísticos aparecerá un submenú para elegir que hacer
 ![](https://github.com/aigora/tw_E10X_2022_2023-fcb/blob/master/IMAGES/Interfaz%20registro.png)
 
@@ -59,3 +61,6 @@ si seleccionas la opción ver registros verás todos los registros que ha habido
 ![](https://github.com/aigora/tw_E10X_2022_2023-fcb/blob/master/IMAGES/Ver%20personas%20registradas.png)
 
 si seleccionas la opción eliminar registro se eliminarán los datos del fichero txt.
+
+- **Opción 4:** 
+Si se elige esta opción se termina el programa
