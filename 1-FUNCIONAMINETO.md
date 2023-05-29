@@ -30,7 +30,9 @@ Si se leen los datos de 2022:
    mínimo y máximo, media y generación total de cada año y también te permite ver la diferencia de energía generada entre 2021 y 2022. Esta información 
    viene implementada en funciones.
      primero sale un submenu para seleccionar de que tipo de energía quieres ver los datos.
- 
+![](https://github.com/aigora/tw_E10X_2022_2023-fcb/blob/master/IMAGES/Eleccion%20para%20ver%20datos%20estad%C3%ADsticos.png)
+   Después te salen los datos
+![](https://github.com/aigora/tw_E10X_2022_2023-fcb/blob/master/IMAGES/Eleccion%20para%20ver%20datos%20estad%C3%ADsticos.png)
 
  * Mercados : Aquí se pueden consultar diferentes datos como el precio de la luz. También se tiene la opción de "comercio" en la que si el usuario decide entrar, verá que puede acceder a los datos de exportaciones e importaciones leyendo el fichero todas-fronteras-fisicos_01-2021_12-2022.csv
 también puede acceder a distintos datos estadísticos.
