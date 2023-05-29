@@ -29,6 +29,9 @@ Si se leen los datos de 2022:
  * Datos estadísticos: En esta parte te permite elegir el tipo de generación de energía de la que quieras ver datos estadísticos. Estos datos son valor 
    mínimo y máximo, media y generación total de cada año y también te permite ver la diferencia de energía generada entre 2021 y 2022. Esta información 
    viene implementada en funciones.
+     primero sale un submenu para seleccionar de que tipo de energía quieres ver los datos.
+ 
+
  * Mercados : Aquí se pueden consultar diferentes datos como el precio de la luz. También se tiene la opción de "comercio" en la que si el usuario decide entrar, verá que puede acceder a los datos de exportaciones e importaciones leyendo el fichero todas-fronteras-fisicos_01-2021_12-2022.csv
 también puede acceder a distintos datos estadísticos.
  * Salir de base de datos: Tienes la opción de salirte de la base de datos.
