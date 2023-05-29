@@ -52,9 +52,9 @@ si seleccionas la opción de datos estadísticos aparecerá un submenú para ele
 ![](https://github.com/aigora/tw_E10X_2022_2023-fcb/blob/master/IMAGES/registronombre.png)
 
 si seleccionas la opción ver registros verás todos los registros que ha habido últimamnete.
-![](https://github.com/aigora/tw_E10X_2022_2023-fcb/blob/master/IMAGES/registronombre.png)
+![](https://github.com/aigora/tw_E10X_2022_2023-fcb/blob/master/IMAGES/Ver%20personas%20registradas.png)
 
-
+si seleccionas la opción eliminar registro se eliminarán los datos del fichero txt.
 
  * Salir de base de datos: Tienes la opción de salirte de la base de datos.
 - Opción 3: Se ejecuta un submenú en el que puedes seleccionar varias opciones.
