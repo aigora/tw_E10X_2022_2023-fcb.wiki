@@ -9,6 +9,9 @@ Además hemos configurado un menú en el que se te abren diversas opciones:
      
 
 - Opcion 2: Se ejecuta la función de leer el fichero denominado generacion_por_tecnologias_21_22_puntos_simplificado.csv y almacena los datos en un vector de estructuras. Además se abre un submenú en el que se te abren diversas opciones de consulta de información:
+![](https://github.com/aigora/tw_E10X_2022_2023-fcb/blob/master/IMAGES/submenubasedatos.png)
+
+
  * Mostrar datos: En este apartado te da a su vez la opción de ver información del año 2021 o del año 2022. Dependiendo del año elegido te aparece la 
    información de los megavatios obtenidos en cada mes de cada tipo.
 
