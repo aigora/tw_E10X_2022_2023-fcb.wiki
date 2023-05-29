@@ -1,4 +1,5 @@
-1. **FUNCIONAMIENTO:**
+1. **FUNCIONAMIENTO**
+
 En primer lugar, te aparece información sobre la empresa de la cual hemos obtenido los datos, para ello hemos utilizado un fichero denominado descripcion.red.electrica.txt.
 Además hemos configurado un menú en el que se te abren diversas opciones:
 - Opción 1: Breve explicación sobre como utilizar de forma correcta la aplicación.
