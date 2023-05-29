@@ -47,7 +47,7 @@ Si seleccionas la opción mostrar datos se mostrán las interacciones con otros 
 ![](https://github.com/aigora/tw_E10X_2022_2023-fcb/blob/master/IMAGES/mostrardatoscomercio.png)
 
 si seleccionas la opción de datos estadísticos podrás ver las medias de los datos mostrados anteriormente.
-![](https://github.com/aigora/tw_E10X_2022_2023-fcb/blob/master/IMAGES/mostrardatoscomercio.png)
+![](https://github.com/aigora/tw_E10X_2022_2023-fcb/blob/master/IMAGES/mediascomercio.png)
 
  
 - **Opción 3:** 
