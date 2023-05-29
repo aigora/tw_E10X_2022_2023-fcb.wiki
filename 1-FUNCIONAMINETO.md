@@ -45,7 +45,11 @@ En la opción comercio se abre un submenú en el que puedes navegar para consult
 Si seleccionas la opción mostrar datos se mostrán las interacciones con otros países cercanos a la península.
 ![](https://github.com/aigora/tw_E10X_2022_2023-fcb/blob/master/IMAGES/mostrardatoscomercio.png)
 
-si seleccionas la opción de datos estadísticos aparecerá un submenú para elegir que dato ver
+
+
+ * Salir de base de datos: Tienes la opción de salirte de la base de datos.
+- Opción 3: Se ejecuta un submenú en el que puedes seleccionar varias opciones.
+si seleccionas la opción de datos estadísticos aparecerá un submenú para elegir que hacer
 ![](https://github.com/aigora/tw_E10X_2022_2023-fcb/blob/master/IMAGES/Interfaz%20registro.png)
 
  si seleccionas la opción de registrarte, te preguntará por tu nombre, apellidos y edad y lo almacenará en el fichero registros.txt
@@ -55,6 +59,3 @@ si seleccionas la opción ver registros verás todos los registros que ha habido
 ![](https://github.com/aigora/tw_E10X_2022_2023-fcb/blob/master/IMAGES/Ver%20personas%20registradas.png)
 
 si seleccionas la opción eliminar registro se eliminarán los datos del fichero txt.
-
- * Salir de base de datos: Tienes la opción de salirte de la base de datos.
-- Opción 3: Se ejecuta un submenú en el que puedes seleccionar varias opciones.
