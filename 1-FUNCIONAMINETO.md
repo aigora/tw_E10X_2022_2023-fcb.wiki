@@ -6,7 +6,12 @@ Además hemos configurado un menú en el que se te abren diversas opciones:
 ![](https://github.com/aigora/tw_E10X_2022_2023-fcb/blob/master/IMAGES/Interfaz.png)
 - Opción 1: Breve explicación sobre como utilizar de forma correcta la aplicación.
 ![](https://github.com/aigora/tw_E10X_2022_2023-fcb/blob/master/IMAGES/instrucciones.1.png)
-      Da la opción para ver los datos de 2021 o 2021.  ![](https://github.com/aigora/tw_E10X_2022_2023-fcb/blob/master/IMAGES/Eleccion%20de%20datos%20por%20a%C3%B1o.png)
+     
+
+- Opcion 2: Se ejecuta la función de leer el fichero denominado generacion_por_tecnologias_21_22_puntos_simplificado.csv y almacena los datos en un vector de estructuras. Además se abre un submenú en el que se te abren diversas opciones de consulta de información:
+ * Mostrar datos: En este apartado te da a su vez la opción de ver información del año 2021 o del año 2022. Dependiendo del año elegido te aparece la 
+   información de los megavatios obtenidos en cada mes de cada tipo.
+ Da la opción para ver los datos de 2021 o 2021.  ![](https://github.com/aigora/tw_E10X_2022_2023-fcb/blob/master/IMAGES/Eleccion%20de%20datos%20por%20a%C3%B1o.png)
 
   Si se leen los datos de 2021:
 
@@ -18,10 +23,6 @@ Si se leen los datos de 2022:
 ![](https://github.com/aigora/tw_E10X_2022_2023-fcb/blob/master/IMAGES/a%C3%B1ounaenergia2022.png)
    
 
-
-- Opcion 2: Se ejecuta la función de leer el fichero denominado generacion_por_tecnologias_21_22_puntos_simplificado.csv y almacena los datos en un vector de estructuras. Además se abre un submenú en el que se te abren diversas opciones de consulta de información:
- * Mostrar datos: En este apartado te da a su vez la opción de ver información del año 2021 o del año 2022. Dependiendo del año elegido te aparece la 
-   información de los megavatios obtenidos en cada mes de cada tipo.
  * Datos estadísticos: En esta parte te permite elegir el tipo de generación de energía de la que quieras ver datos estadísticos. Estos datos son valor 
    mínimo y máximo, media y generación total de cada año y también te permite ver la diferencia de energía generada entre 2021 y 2022. Esta información 
    viene implementada en funciones.
