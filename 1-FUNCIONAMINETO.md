@@ -8,7 +8,7 @@ Además hemos configurado un menú en el que se te abren diversas opciones:
 ![](https://github.com/aigora/tw_E10X_2022_2023-fcb/blob/master/IMAGES/instrucciones.1.png)
       Da la opción para ver los datos de 2021 o 2021.  ![](https://github.com/aigora/tw_E10X_2022_2023-fcb/blob/master/IMAGES/Eleccion%20de%20datos%20por%20a%C3%B1o.png)
   Si se leen los datos de 2021:
-    ![]()
+    ![](https://github.com/aigora/tw_E10X_2022_2023-fcb/blob/master/IMAGES/a%C3%B1ounaenergia2021.png)
 Si se leen los datos de 2022:
     ![]()
 
