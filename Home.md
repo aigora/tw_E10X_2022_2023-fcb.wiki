@@ -2,7 +2,7 @@ Bienvenido a tw_E10X_2022_2023-fcb wiki!
 1. **FUNCIONAMIENTO:**
 
 
-**FUNCIONES**
+2. **FUNCIONES**
 En este apartado se va a explicar la utilidad y funcionamiento de cada una de las funciones implementadas en el código junto con sus prototipos reales. 
  * void mostrar_introduccion(void). Esta función
  * void programaEnUnaFuncion(Energias registros[FILAS]);
