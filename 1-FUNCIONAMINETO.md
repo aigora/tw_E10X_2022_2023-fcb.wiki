@@ -3,7 +3,7 @@
 En primer lugar, te aparece información sobre la empresa de la cual hemos obtenido los datos, para ello hemos utilizado un fichero denominado descripcion.red.electrica.txt.
 Además hemos configurado un menú en el que se te abren diversas opciones:
 
-![](https://github.com/aigora/tw_E10X_2022_2023-fcb/blob/master/IMAGES/Interfaz%20base%20de%20datos.png)
+![](https://github.com/aigora/tw_E10X_2022_2023-fcb/blob/master/IMAGES/Interfaz.png)
 - Opción 1: Breve explicación sobre como utilizar de forma correcta la aplicación.
 ![](https://github.com/aigora/tw_E10X_2022_2023-fcb/blob/master/IMAGES/instrucciones.1.png)
       Da la opción para ver los datos de 2021 o 2021.  ![](https://github.com/aigora/tw_E10X_2022_2023-fcb/blob/master/IMAGES/Eleccion%20de%20datos%20por%20a%C3%B1o.png)
