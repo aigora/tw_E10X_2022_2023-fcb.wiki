@@ -6,6 +6,11 @@ Además hemos configurado un menú en el que se te abren diversas opciones:
 - Opcion 2: Se ejecuta la función de leer el fichero denominado generacion_por_tecnologias_21_22_puntos_simplificado.csv y almacena los datos en un vector de estructuras. Además se abre un submenú en el que se te abren diversas opciones de consulta de información:
  * Mostrar datos: En este apartado te da a su vez la opción de ver información del año 2021 o del año 2022. Dependiendo del año elegido te aparece la 
    información de los megavatios obtenidos en cada mes de cada tipo.
- * Datos estadísticos:
+ * Datos estadísticos: En esta parte te permite elegir el tipo de generación de energía de la que quieras ver datos estadísticos. Estos datos son valor 
+   mínimo y máximo, media y generación total de cada año y también te permite ver la diferencia de energía generada entre 2021 y 2022. Esta información 
+   viene implementada en funciones.
+ * Salir de base de datos: Tienes la opción de salirte de la base de datos.
+- Opción 3: Se ejecuta la opción de abrir un fichero denominado registro.txt y escribir en él. Este registro de la persona se qiueda guardado en dicho 
+  fichero. Es decir esta información no se pierde.
 
 
