@@ -37,6 +37,8 @@ Si se leen los datos de 2022:
  * Mercados : Cuando seleccionas esta opción se abre un submenu en el que seleccionas lo que quieres hacer en esta opción.
 ![](https://github.com/aigora/tw_E10X_2022_2023-fcb/blob/master/IMAGES/Mercados.png)
    En este submenu si accedes a precio de la luz puedes consultar los precios industriales y comerciales.
+![](https://github.com/aigora/tw_E10X_2022_2023-fcb/blob/master/IMAGES/Precio%20luz%20nivel%20comercial.png)
+
 
  * Salir de base de datos: Tienes la opción de salirte de la base de datos.
 - Opción 3: Se ejecuta la opción de abrir un fichero denominado registro.txt y escribir en él. Este registro de la persona se queda guardado en dicho 
